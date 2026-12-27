@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organization Name — Supporting the Community</title>
+  <meta name="description" content="A non-profit organization dedicated to making a real difference. Learn about our mission, programs, and how you can help.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤝</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">Organization Name</a>
+      <nav class="nav">
+        <a href="#mission">Mission</a>
+        <a href="#programs">Programs</a>
+        <a href="#impact">Impact</a>
+        <a href="#get-involved">Get Involved</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Helping people rebuild, one step at a time.</h1>
+        <p class="lead">We provide practical support, community, and resources so individuals and families can move forward with stability and hope.</p>
+        <div class="hero-actions">
+          <a href="#get-involved" class="btn btn-primary">Get Involved</a>
+          <a href="#donate" class="btn btn-secondary">Donate</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="section">
+      <div class="container narrow">
+        <h2>Our Mission</h2>
+        <p>We exist to remove barriers that keep people from stability — whether that's recovery support, basic needs, job readiness, or simply knowing someone has their back. Everything we do is local, practical, and focused on long-term outcomes rather than short-term fixes.</p>
+      </div>
+    </section>
+
+    <section id="programs" class="section section-alt">
+      <div class="container">
+        <h2>What We Do</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Community Support</h3>
+            <p>Weekly groups, peer mentoring, and a place to belong. We focus on consistent presence over one-time events.</p>
+          </article>
+          <article class="card">
+            <h3>Practical Resources</h3>
+            <p>Help with housing navigation, employment readiness, transportation, and connecting people to existing services.</p>
+          </article>
+          <article class="card">
+            <h3>Family &amp; Youth</h3>
+            <p>Programs designed for parents and young people who need stability and positive role models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact" class="section">
+      <div class="container narrow">
+        <h2>Impact</h2>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-number">120+</span>
+            <span class="stat-label">people supported last year</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">48</span>
+            <span class="stat-label">volunteer hours each week</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">of donations go to programs</span>
+          </div>
+        </div>
+        <p class="note">We are a registered 501(c)(3) organization. EIN available upon request. Annual reports published each spring.</p>
+      </div>
+    </section>
+
+    <section id="get-involved" class="section section-alt">
+      <div class="container">
+        <h2>Get Involved</h2>
+        <div class="involve-grid">
+          <div>
+            <h3>Volunteer</h3>
+            <p>We need people for mentoring, event support, and administrative help. No experience required — just consistency.</p>
+            <a href="#contact" class="btn btn-outline">Express Interest</a>
+          </div>
+          <div id="donate">
+            <h3>Donate</h3>
+            <p>Your gift covers program costs, supplies, and the small operating expenses that keep us running.</p>
+            <a href="#" class="btn btn-primary">Donate Now</a>
+            <p class="fine-print">Secure payments via Stripe. One-time or monthly options available.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact Us</h2>
+        <form class="contact-form" name="contact" method="POST" data-netlify="true">
+          <label>
+            Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <p class="contact-info">Or email us directly at <a href="mailto:hello@organization.org">hello@organization.org</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Organization Name. A 501(c)(3) non-profit organization.</p>
+      <p><a href="#">Privacy</a> · <a href="#">Financials</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
